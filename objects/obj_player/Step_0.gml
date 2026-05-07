@@ -4,6 +4,8 @@ leftkey = keyboard_check(vk_left);
 
 // move
 	movedir = rightkey - leftkey;
+	//get face
+	if movedir != 0 {face = movedir};
 
 
 	//get spd
@@ -25,4 +27,13 @@ leftkey = keyboard_check(vk_left);
 
 	//movex
 	x += xspd;
+
+
+//sprite control
+if abs(xspd) > 0 {sprite_index = walk;};
+if xspd == 0 {sprite_index = idle;};
+
+	mask_index = idle;
+
+
 
